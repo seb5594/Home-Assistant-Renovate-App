@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.03
+
+* 📦 Update renovatebot/renovate to 45.12.1 (was 45.11.1).
+
 ## 2026.12.02
 
 * 📦 Update renovatebot/renovate to 45.11.1 (was 45.6.2).
