@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.24-2026.11.1
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 
 # Node.js runs Renovate and the app's own server; Git is what Renovate shells out to for every repository.
 
