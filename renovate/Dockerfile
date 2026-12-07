@@ -15,7 +15,8 @@ ARG RENOVATE_VERSION
 
 RUN apk add --no-cache \
     nodejs \
-    npm
+    npm \
+    libatomic
 
 # Scripts are skipped on purpose: Renovate's only native module (re2, a regular expression engine) would have to
 # be compiled for musl, which needs a compiler and minutes of build time on every architecture. Renovate falls
@@ -35,6 +36,7 @@ FROM ${BUILD_FROM}
 RUN apk add --no-cache \
     nodejs \
     npm \
+    libatomic \
     git \
     && addgroup -S -g 1001 renovate \
     && adduser -S -D -H -u 1001 -G renovate -h /data/home renovate

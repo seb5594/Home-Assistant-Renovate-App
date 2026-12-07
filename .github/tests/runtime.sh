@@ -19,11 +19,11 @@ check() {
   fi
 }
 
-node_is_24() { node --version | grep -q '^v24\.'; }
+node_is_26() { node --version | grep -q '^v26\.'; }
 renovate_reports_version() { RENOVATE_X_IGNORE_RE2=true node "$RENOVATE_BIN" --version | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; }
 
 # The runtime and the tools Renovate shells out to.
-check 'Node.js 24 is installed' node_is_24
+check 'Node.js 26 is installed' node_is_26
 check 'Git is installed' git --version
 check 'npm is installed' npm --version
 check 'Node.js has the built-in SQLite driver' node --disable-warning=ExperimentalWarning -e 'require("node:sqlite")'
