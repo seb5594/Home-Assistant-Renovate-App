@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fseb5594%2FHome-Assistant-Renovate-App"><img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=Add%20app%20repository&amp;color=18BCF2&amp;logo=homeassistant&amp;logoColor=white&amp;style=for-the-badge" alt="Home Assistant" height="28"></a><br>
-  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases/tag/2026.12.11"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=2026.12.11&amp;color=1877A5&amp;style=for-the-badge" alt="app version" height="28"></a>
+  <a href="https://github.com/seb5594/Home-Assistant-Renovate-App/releases/tag/v45.49.6"><img src="https://img.shields.io/static/v1?label=app%20version&amp;message=45.49.6&amp;color=1877A5&amp;style=for-the-badge" alt="app version" height="28"></a>
   <img src="https://img.shields.io/static/v1?label=image%20pulls&amp;message=205&amp;color=1877A5&amp;style=for-the-badge" alt="image pulls" height="28"><br>
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=experimental&amp;color=2F855A&amp;style=flat" alt="stage" height="20">
   <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="20">
@@ -120,7 +120,7 @@ The part that makes CE a "server" (schedule, job queue, webhooks, status) is wha
 
 ## Updates and versions
 
-Versions are calendar based: `YYYY.MM.DD` for the first build of a day, then `.1`, `.2`, and so on. The pinned Renovate version and the Alpine packages are updated automatically by the release pipeline; the [changelog](renovate/CHANGELOG.md) says what changed. Pre-built images are published to the GitHub container registry for both architectures.
+The app version is the exact stable version of upstream Renovate (for example `45.49.6`), so Home Assistant can compare it directly with the upstream release. The scheduled release workflow follows new Renovate releases, updates the pinned npm package, and copies the original upstream release notes into the [changelog](renovate/CHANGELOG.md). Base-image and other packaging updates keep the current upstream version. Pre-built images are published to the GitHub container registry for both architectures.
 
 ## Documentation
 

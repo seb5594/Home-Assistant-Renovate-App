@@ -3,11 +3,11 @@ ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 # Node.js runs Renovate and the app's own server; Git is what Renovate shells out to for every repository.
 
 # Renovate is published as an npm package and as a container image under the same version number. The image
-# tag is what the release pipeline follows (see .github/workflows/upstream.yml): a new Renovate release raises
-# this line, the app version and the changelog by itself. The package is installed from npm below, because the
-# official image is built for glibc and this base image uses musl.
+# tag is what the release pipeline follows (see .github/workflows/upstream.yml): the app version is the exact
+# upstream Renovate version and the original release notes are copied into the app changelog. The package is
+# installed from npm below, because the official image is built for glibc and this base image uses musl.
 # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
-ARG RENOVATE_VERSION=45.48.4
+ARG RENOVATE_VERSION=45.49.6
 
 FROM ${BUILD_FROM} AS engine
 
@@ -53,7 +53,7 @@ RUN find /etc/s6-overlay/s6-rc.d -type f \( -name run -o -name finish \) -exec c
 
 ENV NODE_ENV=production
 
-ARG BUILD_VERSION=2026.12.22
+ARG BUILD_VERSION=45.49.6
 RUN mkdir -p /etc/renovate-app && echo "${BUILD_VERSION}" >/etc/renovate-app/version
 LABEL io.hass.version="${BUILD_VERSION}" \
     io.hass.type="addon" \

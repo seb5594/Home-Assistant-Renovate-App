@@ -95,3 +95,29 @@ test('config.yaml and the translations are generated from the registry (run tool
   const result = spawnSync(process.execPath, ['--disable-warning=ExperimentalWarning', tool, '--check'], { encoding: 'utf8' });
   assert.equal(result.status, 0, result.stderr);
 });
+
+test('the app version follows the pinned upstream Renovate release and records its release notes', (t) => {
+  const repository = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
+  const policyPath = path.join(repository, '.github/upstream.json');
+  if (!existsSync(policyPath)) return t.skip('the repository metadata is not mounted in the image');
+
+  const policy = JSON.parse(readFileSync(policyPath, 'utf8'));
+  assert.equal(policy.versionArgument, 'RENOVATE_VERSION');
+  assert.equal(policy.majorUpdates, 'approval');
+  assert.equal(policy.releaseNotes.repository, 'renovatebot/renovate');
+  assert.equal(policy.releaseNotes.tagPattern, '{version}');
+  assert.equal(policy.releaseNotes.versionArgument, 'RENOVATE_VERSION');
+
+  const dockerfile = readFileSync(path.join(repository, 'renovate/Dockerfile'), 'utf8');
+  const pinned = dockerfile.match(/^ARG RENOVATE_VERSION=(\d+\.\d+\.\d+)$/m)?.[1];
+  const buildVersion = dockerfile.match(/^ARG BUILD_VERSION=(\d+\.\d+\.\d+)$/m)?.[1];
+  const configVersion = readFileSync(path.join(repository, 'renovate/config.yaml'), 'utf8').match(/^version:\s*"([^"]+)"$/m)?.[1];
+  assert.match(pinned ?? '', /^\d+\.\d+\.\d+$/);
+  assert.equal(buildVersion, pinned);
+  assert.equal(configVersion, pinned);
+
+  const changelog = readFileSync(path.join(repository, 'renovate/CHANGELOG.md'), 'utf8');
+  const escaped = pinned.replaceAll('.', '\\.');
+  assert.match(changelog, new RegExp(`^## ${escaped}$`, 'm'));
+  assert.match(changelog, new RegExp(`Source: \\[upstream release\\]\\(https://github\\.com/renovatebot/renovate/releases/tag/${escaped}\\)`));
+});

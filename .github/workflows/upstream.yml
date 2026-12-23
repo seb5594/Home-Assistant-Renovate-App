@@ -1,8 +1,8 @@
 name: Follow upstream releases
 
-# A new release of the packaged software becomes a new version of the app by itself:
-# the engine script changes the pin in the Dockerfile and raises the app version
-# (see .scripts/upstream.py in the engine), then explicitly starts the release pipeline.
+# A new upstream Renovate release becomes the app version by itself. The shared engine
+# changes the pin, copies the upstream release notes into CHANGELOG.md and starts the
+# release pipeline (see .scripts/upstream.py in the engine).
 
 on:
   schedule:
