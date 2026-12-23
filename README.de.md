@@ -94,7 +94,7 @@ Was CE zum „Server“ macht (Zeitplan, Warteschlange, Webhooks, Status), ergä
 
 ## Updates und Versionen
 
-Die Versionen sind kalenderbasiert: `YYYY.MM.DD` für den ersten Build eines Tages, danach `.1`, `.2` und so weiter. Die gepinnte Renovate-Version und die Alpine-Pakete aktualisiert die Release-Pipeline automatisch; das [Änderungsprotokoll](renovate/CHANGELOG.md) nennt die Änderungen. Fertige Images für beide Architekturen liegen in der GitHub Container Registry.
+Die App-Version entspricht exakt der stabilen Version des Upstream-Projekts Renovate (zum Beispiel `45.49.6`). Dadurch kann Home Assistant neue Versionen direkt miteinander vergleichen. Der geplante Release-Workflow folgt neuen Renovate-Releases, aktualisiert das fest gepinnte npm-Paket und übernimmt die Original-Release-Notes in das [Änderungsprotokoll](renovate/CHANGELOG.md). Änderungen am Basis-Image oder an der Verpackung behalten die aktuelle Upstream-Version. Fertige Images für beide Architekturen liegen in der GitHub Container Registry.
 
 ## Dokumentation
 

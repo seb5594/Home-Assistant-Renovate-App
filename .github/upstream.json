@@ -1,0 +1,11 @@
+{
+  "versionArgument": "RENOVATE_VERSION",
+  "majorUpdates": "approval",
+  "releaseNotes": {
+    "repository": "renovatebot/renovate",
+    "tagPattern": "{version}",
+    "versionArgument": "RENOVATE_VERSION",
+    "versioning": "independent",
+    "maxCharacters": 20000
+  }
+}
