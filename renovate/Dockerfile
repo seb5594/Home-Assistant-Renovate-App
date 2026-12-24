@@ -7,7 +7,7 @@ ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 # upstream Renovate version and the original release notes are copied into the app changelog. The package is
 # installed from npm below, because the official image is built for glibc and this base image uses musl.
 # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
-ARG RENOVATE_VERSION=45.49.6
+ARG RENOVATE_VERSION=45.50.2
 
 FROM ${BUILD_FROM} AS engine
 
