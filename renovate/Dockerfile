@@ -53,7 +53,7 @@ RUN find /etc/s6-overlay/s6-rc.d -type f \( -name run -o -name finish \) -exec c
 
 ENV NODE_ENV=production
 
-ARG BUILD_VERSION=45.49.6
+ARG BUILD_VERSION=45.50.2
 RUN mkdir -p /etc/renovate-app && echo "${BUILD_VERSION}" >/etc/renovate-app/version
 LABEL io.hass.version="${BUILD_VERSION}" \
     io.hass.type="addon" \
