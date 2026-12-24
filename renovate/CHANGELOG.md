@@ -1,5 +1,25 @@
 # Changelog
 
+## 45.50.3
+
+* 📦 Update renovatebot/renovate to 45.50.3 (was 45.50.2).
+
+<details>
+<summary>Original upstream changelog</summary>
+
+## [45.50.3](https://github.com/renovatebot/renovate/compare/45.50.2...45.50.3) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update renovate-base-image to v14.19.3 (main) ([#49216](https://github.com/renovatebot/renovate/issues/49216)) ([fdf82b3](https://github.com/renovatebot/renovate/commit/fdf82b3b4a2102206d24899d0e48187587c55447))
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @containerbase/istanbul-reports-html to v2.0.33 (main) ([#49215](https://github.com/renovatebot/renovate/issues/49215)) ([df12bf2](https://github.com/renovatebot/renovate/commit/df12bf210c90e6aea045e7bd37e54388499ef70c))
+
+Source: [upstream release](https://github.com/renovatebot/renovate/releases/tag/45.50.3)
+</details>
+
 ## 45.50.2
 
 * Dependencies: Update ghcr.io/renovatebot/renovate Docker tag to v45.50.2.
