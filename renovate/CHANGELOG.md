@@ -1,5 +1,21 @@
 # Changelog
 
+## 45.54.4
+
+* 📦 Update renovatebot/renovate to 45.54.4 (was 45.52.0).
+
+<details>
+<summary>Original upstream changelog</summary>
+
+## [45.54.4](https://github.com/renovatebot/renovate/compare/45.54.3...45.54.4) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update renovate-base-image to v14.23.2 (main) ([#49257](https://github.com/renovatebot/renovate/issues/49257)) ([76e64ff](https://github.com/renovatebot/renovate/commit/76e64ffe87b4e7ac8757d792783b3e6cc20fb136))
+
+Source: [upstream release](https://github.com/renovatebot/renovate/releases/tag/45.54.4)
+</details>
+
 ## 45.52.0
 
 * 📦 Update renovatebot/renovate to 45.52.0 (was 45.50.3).
