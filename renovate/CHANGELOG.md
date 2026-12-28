@@ -1,5 +1,21 @@
 # Changelog
 
+## 45.57.0
+
+* 📦 Update renovatebot/renovate to 45.57.0 (was 45.56.0).
+
+<details>
+<summary>Original upstream changelog</summary>
+
+## [45.57.0](https://github.com/renovatebot/renovate/compare/45.56.4...45.57.0) (2026-12-28)
+
+### Features
+
+* **static-data:** add 2 new mise tools ([#49298](https://github.com/renovatebot/renovate/issues/49298)) ([8d9c136](https://github.com/renovatebot/renovate/commit/8d9c136367ac041635433100eda7e8f7201b6a25))
+
+Source: [upstream release](https://github.com/renovatebot/renovate/releases/tag/45.57.0)
+</details>
+
 ## 45.56.0
 
 * 📦 Update renovatebot/renovate to 45.56.0 (was 45.54.4).
