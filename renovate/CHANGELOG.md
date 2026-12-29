@@ -1,5 +1,25 @@
 # Changelog
 
+## 45.57.3
+
+* 📦 Update renovatebot/renovate to 45.57.3 (was 45.57.0).
+
+<details>
+<summary>Original upstream changelog</summary>
+
+## [45.57.3](https://github.com/renovatebot/renovate/compare/45.57.2...45.57.3) (2026-12-29)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency re2js@>=2.2.0 <2.8.7 to v2.12.0 (main) ([#49314](https://github.com/renovatebot/renovate/issues/49314)) ([3b677a3](https://github.com/renovatebot/renovate/commit/3b677a36edd4f9c35ba4a69b7b44ac7e6d064023))
+
+### Build System
+
+* **deps:** update dependency markdown-it to v15.2.0 (main) ([#49313](https://github.com/renovatebot/renovate/issues/49313)) ([41d8d7f](https://github.com/renovatebot/renovate/commit/41d8d7f410c862a33309b87a8ca95f5c02a087b6))
+
+Source: [upstream release](https://github.com/renovatebot/renovate/releases/tag/45.57.3)
+</details>
+
 ## 45.57.0
 
 * 📦 Update renovatebot/renovate to 45.57.0 (was 45.56.0).
