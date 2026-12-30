@@ -1,5 +1,25 @@
 # Changelog
 
+## 45.60.0
+
+* 📦 Update renovatebot/renovate to 45.60.0 (was 45.57.3).
+
+<details>
+<summary>Original upstream changelog</summary>
+
+## [45.60.0](https://github.com/renovatebot/renovate/compare/45.59.1...45.60.0) (2026-12-30)
+
+### Features
+
+* **deps:** update renovate-base-image to v14.27.0 (main) ([#49327](https://github.com/renovatebot/renovate/issues/49327)) ([a58b811](https://github.com/renovatebot/renovate/commit/a58b81142eea172e358b6cc505601b46534a04ec))
+
+### Miscellaneous Chores
+
+* **deps:** update zizmor (main) ([#49325](https://github.com/renovatebot/renovate/issues/49325)) ([c9bb398](https://github.com/renovatebot/renovate/commit/c9bb398a9d05f7a0a7c31cc9ecf2d244caa49d0e))
+
+Source: [upstream release](https://github.com/renovatebot/renovate/releases/tag/45.60.0)
+</details>
+
 ## 45.57.3
 
 * 📦 Update renovatebot/renovate to 45.57.3 (was 45.57.0).
