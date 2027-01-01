@@ -1,5 +1,21 @@
 # Changelog
 
+## 45.61.0
+
+* 📦 Update renovatebot/renovate to 45.61.0 (was 45.60.9).
+
+<details>
+<summary>Original upstream changelog</summary>
+
+## [45.61.0](https://github.com/renovatebot/renovate/compare/45.60.9...45.61.0) (2027-01-01)
+
+### Features
+
+* **deps:** update renovate-base-image to v14.28.0 (main) ([#49371](https://github.com/renovatebot/renovate/issues/49371)) ([2cf6d76](https://github.com/renovatebot/renovate/commit/2cf6d76c7935fa07398e92b204bfe53531521fd6))
+
+Source: [upstream release](https://github.com/renovatebot/renovate/releases/tag/45.61.0)
+</details>
+
 ## 45.60.9
 
 * Synchronize the app version with the already merged upstream Renovate 45.60.9 pin.
