@@ -1,5 +1,12 @@
 # Changelog
 
+## 45.60.9
+
+* Synchronize the app version with the already merged upstream Renovate 45.60.9 pin.
+* Upstream updates its base image to 14.27.8 and devcontainer to 15.1.73.
+
+Source: [upstream release](https://github.com/renovatebot/renovate/releases/tag/45.60.9)
+
 ## 45.60.5
 
 * 📦 Update renovatebot/renovate to 45.60.5 (was 45.60.0).
