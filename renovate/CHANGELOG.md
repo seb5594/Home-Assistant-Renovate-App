@@ -1,5 +1,25 @@
 # Changelog
 
+## 45.61.2
+
+* 📦 Update renovatebot/renovate to 45.61.2 (was 45.61.0).
+
+<details>
+<summary>Original upstream changelog</summary>
+
+## [45.61.2](https://github.com/renovatebot/renovate/compare/45.61.1...45.61.2) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** update renovate-base-image to v14.28.2 (main) ([#49385](https://github.com/renovatebot/renovate/issues/49385)) ([bae4756](https://github.com/renovatebot/renovate/commit/bae47560849cac7adfbdfde4e7d245b528e262ed))
+
+### Miscellaneous Chores
+
+* **deps:** update ghcr.io/containerbase/devcontainer docker tag to v15.1.75 (main) ([#49384](https://github.com/renovatebot/renovate/issues/49384)) ([38f7962](https://github.com/renovatebot/renovate/commit/38f7962d4d6c402048d98dd23a26316807900ff4))
+
+Source: [upstream release](https://github.com/renovatebot/renovate/releases/tag/45.61.2)
+</details>
+
 ## 45.61.0
 
 * 📦 Update renovatebot/renovate to 45.61.0 (was 45.60.9).
